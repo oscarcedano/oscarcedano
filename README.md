@@ -5,6 +5,7 @@
 ## 🛠️ Tech stack
 
 &nbsp;⚙️ **Languages:** Python · PHP · Go · SQL · Javascript · Typescript · C · C++
+
 &nbsp;⚙️ **Frameworks:** Laravel · FastAPI · Playwright · Puppeteer
 &nbsp;⚙️ **Scripting:** Bash · Powershell
 &nbsp;⚙️ **Tools:** Docker · Git · GitHub Actions · TDD · Spec-Driven Development (SDD)
