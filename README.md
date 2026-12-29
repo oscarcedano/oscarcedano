@@ -4,13 +4,11 @@
 
 ## 🛠️ Tech stack
 
-⚙️ **Languages:** Python · PHP · Go · SQL · Javascript · Typescript · C · C++
-⚙️ **Frameworks:** Laravel · FastAPI · Playwright · Puppeteer
-⚙️ **Scripting:** Bash · Powershell
-⚙️ **Tools:** Docker · Git · GitHub Actions · TDD · Spec-Driven Development (SDD)
-⚙️ **AI:** Antigravity CLI
-
-Current learning Android Development 😉
+&nbsp;⚙️ **Languages:** Python · PHP · Go · SQL · Javascript · Typescript · C · C++
+&nbsp;⚙️ **Frameworks:** Laravel · FastAPI · Playwright · Puppeteer
+&nbsp;⚙️ **Scripting:** Bash · Powershell
+&nbsp;⚙️ **Tools:** Docker · Git · GitHub Actions · TDD · Spec-Driven Development (SDD)
+&nbsp;⚙️ **AI:** Antigravity CLI
 
 ## 📌 Featured projects
 
